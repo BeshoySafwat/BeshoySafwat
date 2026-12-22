@@ -21,7 +21,7 @@
 
 <a href="https://www.linkedin.com/in/beshoy-safwat01/" target="_blank" height=" 35px"><img src="https://img.shields.io/badge/-Beshoy%20Safwat-1a293a?style=for-the-badge&logo=LinkedIn&logoColor=White"/></a>
 <a href="https://t.me/BeshoySafwat1" target="_blank" height=" 35px"><img src="https://img.shields.io/badge/-Beshoy%20Safwat-0077B5?style=for-the-badge&logo=Telegram&logoColor=white"/></a>
-<a href="mailto:beshoosafwat0@gmail.com" target="_blank" height=" 35px"><img src="https://img.shields.io/badge/-Beshoy%20Safwat-df412f?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
+<a href="mailto:beshoy.s.awad@gmail.com" target="_blank" height=" 35px"><img src="https://img.shields.io/badge/-Beshoy%20Safwat-df412f?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
 
 ### 🛠 &nbsp;Languages and Tools:
 ![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
